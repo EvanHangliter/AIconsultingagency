@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #0B1220;
+  color: #F5EFE6;
+}
+
+/* Subtle texture overlay for hero */
+.hero-bg {
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(191, 87, 0, 0.18), transparent 60%),
+    radial-gradient(900px 500px at 95% 10%, rgba(47, 133, 90, 0.14), transparent 60%),
+    linear-gradient(180deg, #0B1220 0%, #0B1220 100%);
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(245, 239, 230, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 239, 230, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 85%);
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-rust-500 px-6 py-3 text-base font-semibold text-white shadow-lg shadow-rust-700/30 ring-1 ring-inset ring-rust-600 transition hover:bg-rust-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-rust-500 focus:ring-offset-ink-950;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center rounded-md bg-transparent px-6 py-3 text-base font-semibold text-bone ring-1 ring-inset ring-bone/30 transition hover:bg-bone/5 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-bone/40 focus:ring-offset-ink-950;
+}
+
+.label {
+  @apply text-sm font-medium text-bone/80;
+}
+
+.input {
+  @apply mt-1 block w-full rounded-md border-0 bg-ink-900 px-3 py-2.5 text-bone shadow-sm ring-1 ring-inset ring-bone/15 placeholder:text-bone/40 focus:ring-2 focus:ring-inset focus:ring-rust-500 sm:text-sm;
+}
+
+.kicker {
+  @apply inline-flex items-center gap-2 rounded-full bg-rust-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-rust-500 ring-1 ring-rust-500/30;
+}
